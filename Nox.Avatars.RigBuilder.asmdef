@@ -7,8 +7,8 @@
     "Nox.CCK.Avatars.Rigging",
     "Unity.Animation.Rigging",
     "Nox.Avatars",
-    "Nox.Avatars.Parameters"
-  ],
+    "Nox.CCK.Assets",
+    "Nox.Avatars.Parameters"],
   "includePlatforms": [],
   "excludePlatforms": [],
   "allowUnsafeCode": false,
@@ -19,3 +19,4 @@
   "versionDefines": [],
   "noEngineReferences": false
 }
+
